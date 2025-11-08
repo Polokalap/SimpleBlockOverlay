@@ -1,0 +1,7 @@
+{
+  "text.config.main-config.option.enabled": "Enable",
+  "text.config.main-config.option.shake": "Shake",
+  "text.config.main-config.option.shakeAmplifier": "Shake amplifier",
+  "text.config.main-config.option.color": "Color",
+  "text.config.main-config.title": "Simple Block Overlay config"
+}

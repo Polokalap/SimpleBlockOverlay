@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "simpleblockoverlay",
+  "version": "${version}",
+  "name": "Simple Block Overlay",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/simpleblockoverlay/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "mel.Polokalap.overlay.client.MainClient"
+    ],
+    "main": [
+      "mel.Polokalap.overlay.Main"
+    ],
+    "modmenu": [
+    ]
+  },
+  "mixins": [
+    "simpleblockoverlay.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "1.21.*",
+    "modmenu": "*",
+    "owo-lib": "*"
+  }
+}

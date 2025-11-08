@@ -1,0 +1,4 @@
+/overlayconfig
+/overlayconfigq
+/overlayconfig
+/gamemode creative
