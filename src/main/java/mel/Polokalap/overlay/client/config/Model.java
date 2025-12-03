@@ -11,7 +11,7 @@ public class Model {
     public boolean enabled = true;
     public boolean shake = true;
 
-    public float shakeAmplifier = 10.0f;
+    public float shakeAmplifier = 1.0f;
 
     public Color color  = Color.ofRgb(0xFFC0CB);
 
